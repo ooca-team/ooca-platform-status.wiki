@@ -15,3 +15,4 @@ Mobiles-app
 - [ ] Swap Camera
 
 - [ ] Feedback Form.
+- [ ] Stress test form.
