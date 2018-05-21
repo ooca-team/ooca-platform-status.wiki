@@ -11,10 +11,10 @@
 - Nasket : api update appointment status
 
 ### Exam-UI
-![เลือกรายชื่อผู้ให้คำปรึกษา](https://photos.app.goo.gl/OHuLZArV3NyLMyEM2)
-![ข้อมูลผู้ให้คำปรึกษา](https://photos.app.goo.gl/mPzmDQZ0Bmhfl1612)
-![เลือกเวลา](/time-slots.png)
-![หน้ายืนยันนัดหมาย](https://photos.app.goo.gl/M4ygH5LZKTt0PYA22)
+![เลือกรายชื่อผู้ให้คำปรึกษา](https://github.com/ooca-team/ooca-platform-status/wiki/assets/images/providers-list.png)
+![ข้อมูลผู้ให้คำปรึกษา](https://github.com/ooca-team/ooca-platform-status/wiki/assets/images/provider-detail.png)
+![เลือกเวลา](https://github.com/ooca-team/ooca-platform-status/wiki/assets/images/time-slots.png)
+![หน้ายืนยันนัดหมาย](https://github.com/ooca-team/ooca-platform-status/wiki/assets/images/confirm-appointment.png)
 
 ### Docs
 
