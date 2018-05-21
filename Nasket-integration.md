@@ -13,7 +13,7 @@
 ### Exam-UI
 ![เลือกรายชื่อผู้ให้คำปรึกษา](https://photos.app.goo.gl/OHuLZArV3NyLMyEM2)
 ![ข้อมูลผู้ให้คำปรึกษา](https://photos.app.goo.gl/mPzmDQZ0Bmhfl1612)
-![เลือกเวลา](https://photos.app.goo.gl/GKw4KAGid82HgIyU2)
+![เลือกเวลา](/time-slots.png)
 ![หน้ายืนยันนัดหมาย](https://photos.app.goo.gl/M4ygH5LZKTt0PYA22)
 
 ### Docs
